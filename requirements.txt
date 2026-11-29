@@ -1,0 +1,1 @@
+# No runtime dependencies. The optional real-model run uses a local Ollama server.
